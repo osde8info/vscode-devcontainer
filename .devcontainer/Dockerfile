@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/python:3.12 #debian
+FROM mcr.microsoft.com/devcontainers/python:3.12
 
 ARG USER=developer
 ARG DEBIAN_FRONTEND=noninteractive
